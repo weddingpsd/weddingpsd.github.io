@@ -7,7 +7,7 @@ A practical reference guide for Indian wedding photographers, Karizma album desi
 | Album Format | Print Size | Pixels at 300 DPI | Recommended Tool |
 | --- | --- | --- | --- |
 | Karizma Full Spread | 12 x 36 in | 10800 x 3600 px | [12x36 Sheet Splitter](https://weddingpsd.com/tools/12x36-sheet-splitter) |
-| Cover / Half Sheet | 12 x 18 in | 5400 x 3600 px | [12x18 Cover PSDs](https://weddingpsd.com/category/12x18-wedding-cover-psd) |
+| Cover / Half Sheet | 12 x 18 in | 5400 x 3600 px | [Album Cover PSDs](https://weddingpsd.com/album-cover-psd) |
 | Photobook Spread | 18 x 12 in | 5400 x 3600 px | [300 DPI Changer](https://weddingpsd.com/tools/image-dpi-changer) |
 | Passport / ID Photo | 3.5 x 4.5 cm | 413 x 531 px | [Exact KB Compressor](https://weddingpsd.com/tools/exact-size-kb-compressor) |
 
@@ -37,6 +37,8 @@ A practical reference guide for Indian wedding photographers, Karizma album desi
 
 ## Layered PSD Collections
 - [WEDDINGPSD Home](https://weddingpsd.com)
-- [12x36 Wedding Album PSD Sheets](https://weddingpsd.com/category/12x36-wedding-album-psd)
-- [Pre-Wedding Album PSD Templates](https://weddingpsd.com/category/pre-wedding-album-psd)
-- [Wedding Clip Mask Overlays](https://weddingpsd.com/category/wedding-clip-mask)
+- [12x36 Wedding Album PSD Sheets](https://weddingpsd.com/wedding-album-psd)
+- [Album Cover PSD Templates](https://weddingpsd.com/album-cover-psd)
+- [Pre-Wedding Album PSD Templates](https://weddingpsd.com/pre-wedding-album-psd)
+- [Marathi Album PSD Templates](https://weddingpsd.com/marathi-album-psd)
+- [Wedding Clip Mask Overlays](https://weddingpsd.com/wedding-clip-mask)
